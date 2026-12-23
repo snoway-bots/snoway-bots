@@ -10,13 +10,13 @@
 [![Site](https://img.shields.io/badge/Site-snoway--bots.xyz-2E6ADD?style=for-the-badge)](https://snoway-bots.xyz)
 [![Top.gg](https://img.shields.io/badge/Top.gg-Voter_pour_Snoway-FF3366?style=for-the-badge)](https://top.gg/fr/bot/1255421931230990366)
 
-[Nos bots](#nos-bots) · [Bien choisir](#quel-bot-choisir-) · [Commencer](#commencer) · [Offres](#offres) · [Aide](#besoin-daide-) · [English](#english)
+[Nos bots](#nos-bots) / [Bien choisir](#quel-bot-choisir-) / [Commencer](#commencer) / [Offres](#offres) / [Aide](#besoin-daide-) / [English](#english)
 
 </div>
 
 ## Qui sommes-nous ?
 
-Snoway est un ensemble de bots Discord réunis sous la marque **SnowayBots**. Chaque bot a son domaine : gestion générale, modération, vocal, giveaways, radio ou événements.
+Snoway est un ensemble de bots Discord réunis sous la marque **SnowayBots**, chacun avec son domaine : gestion générale, modération, vocal, giveaways, radio ou événements
 
 - **Tout se règle sur Discord**, avec des panneaux à boutons et à menus
 - **Commandes au choix**, avec le préfixe du bot ou en slash avec `/`
@@ -40,7 +40,7 @@ Et pendant les événements :
 | **Halloween** | Une chasse aux bonbons dans les salons, avec classement et récompenses | `h!` |
 | **Noël** | Une boîte à ouvrir chaque jour, des roues à lancer et des boîtes surprises dans les salons | `n!` |
 
-Ces préfixes sont ceux d'origine, ils peuvent être changés sur chaque serveur. Mentionnez un bot pour connaître le sien.
+Ces préfixes sont ceux d'origine et peuvent être changés sur chaque serveur : mentionnez un bot pour connaître le sien
 
 ## Quel bot choisir ?
 
@@ -58,7 +58,7 @@ Ces préfixes sont ceux d'origine, ils peuvent être changés sur chaque serveur
 2. Écrivez `+help` ou `/help` pour voir les commandes
 3. Réglez le bot directement sur Discord
 
-Ce lien ajoute **Gestion**, le bot généraliste. Pour les autres bots, passez par le [serveur Discord](https://discord.gg/snoway).
+Ce lien ajoute **Gestion**, le bot généraliste : pour les autres bots, passez par le [serveur Discord](https://discord.gg/snoway)
 
 ## Offres
 
@@ -68,7 +68,7 @@ Ce lien ajoute **Gestion**, le bot généraliste. Pour les autres bots, passez p
 | **Premium** | 0,50 € par serveur et par mois |
 | **Personnalisé**, un bot avec son propre nom et son propre avatar | 2,50 € par bot et par mois |
 
-Pour le détail d'une offre ou une commande, contactez le [support](https://discord.gg/snoway).
+Pour le détail d'une offre ou une commande, contactez le [support](https://discord.gg/snoway)
 
 ## Besoin d'aide ?
 
@@ -77,10 +77,10 @@ Pour le détail d'une offre ou une commande, contactez le [support](https://disc
 - **Questions fréquentes** : [snoway-bots.xyz/faq](https://snoway-bots.xyz/faq)
 - **État des bots** : [snoway-bots.xyz/status](https://snoway-bots.xyz/status)
 
-Pour aller plus vite, indiquez le bot, la commande utilisée et le message affiché.
+Pour aller plus vite, indiquez le bot, la commande utilisée et le message affiché
 
 > [!WARNING]
-> Discord vous a envoyé un lien vers notre dépôt de tokens ? Lisez [Token Shielder](https://github.com/snoway-bots/Token-Shielder), tout y est expliqué.
+> Discord vous a envoyé un lien vers notre dépôt de tokens ? Lisez [Token Shielder](https://github.com/snoway-bots/Token-Shielder), tout y est expliqué
 
 ## L'équipe
 
@@ -89,9 +89,11 @@ Pour aller plus vite, indiquez le bot, la commande utilisée et le message affic
 
 ## English
 
-**Snoway is a family of Discord bots**: server management (Gestion), moderation (Sanction), voice channels (Voices), giveaways (Giveaway), radio (Radio), an assistant (Snoway IA) and seasonal events (Halloween and Noël). Everything is set up on Discord with buttons and menus, using a prefix or slash commands, in 9 languages.
+**Snoway is a family of Discord bots**: server management (Gestion), moderation (Sanction), voice channels (Voices), giveaways (Giveaway), radio (Radio), an assistant (Snoway IA) and seasonal events (Halloween and Noël)
 
-Need help? [Join our Discord server](https://discord.gg/snoway).
+Everything is set up on Discord with buttons and menus, using a prefix or slash commands, in 9 languages
+
+Need help? [Join our Discord server](https://discord.gg/snoway)
 
 ---
 
